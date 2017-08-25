@@ -1,4 +1,4 @@
-Existe una funciona dentro de: templatepadre >> inc >> templatepadre-template-functions.php
+Existe una funcion dentro de: templatepadre >> inc >> templatepadre-template-functions.php
 
 buscamos el filtro: ver (V65)
 
