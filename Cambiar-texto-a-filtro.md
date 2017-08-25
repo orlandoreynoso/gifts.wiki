@@ -6,6 +6,6 @@ ver (v69)
    `echo '<pre>';`
     `var_dump();`
    `echo '</pre>';`
-   `$filtro['date'] = _('Nuevos productos de nuevo', 'woocommerce');`
+   `$filtro['date'] = _('Nuevos productos de primero', 'woocommerce');`
    `return $filtro;`
 `}`
