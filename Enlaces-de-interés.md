@@ -6,6 +6,8 @@ https://wordpress.stackexchange.com/questions/218610/give-priority-to-child-them
 
 https://codex.wordpress.org/Child_Themes
 
+http://www.wpthemedetector.com/child-themes-enqueuing-the-parent-theme-stylesheet-instead-of-using-import/
+
 Es este enlace da la solución:
 https://teamtreehouse.com/community/wordpress-how-to-enqueue-script-to-child-theme
 
