@@ -4,7 +4,7 @@ ver (v69)
 
 `function my_function($filtro){
    echo '<pre>';
-    var_dump();`
+    var_dump();
    echo '</pre>';
    $filtro['date'] = _('Nuevos productos de primero', 'woocommerce');
    return $filtro;
