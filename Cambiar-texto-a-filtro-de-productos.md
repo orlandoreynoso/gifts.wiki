@@ -1,6 +1,6 @@
 ver (v69)
 
-`add_filter('woocommerce_catalog_orderby','my_function',40);`
+`add_filter('woocommerce_catalog_orderby','my_function',40, 1);`
 
 `function my_function($filtro){
    echo '<pre>';
